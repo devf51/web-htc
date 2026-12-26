@@ -1,0 +1,38 @@
+# ข้อมูลเว็บเดิม (ราว 266 MB) อยู่ในเครื่องเท่านั้น
+/เก่า/
+/htc-files/
+
+# ไฟล์ที่ผู้ใช้อัปโหลด หลักฐานร้องเรียน และข้อมูลสำรอง
+/data/
+/backups/
+*.dump
+*.sql.gz
+
+# ความลับ
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ของที่ติดตั้งหรือสร้างใหม่ได้
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# ผลเทสต์
+coverage/
+playwright-report/
+test-results/
+
+# เครื่องมือและระบบปฏิบัติการ
+.claude/settings.local.json
+.impeccable/config.local.json
+.DS_Store
+*.log
+
+docs/
+CLAUDE.md
+PRODUCT.md
